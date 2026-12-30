@@ -6,5 +6,4 @@ for i in range(10):
         cnt_3+=1
     if n%5==0:
         cnt_5+=1
-print(cnt_3,end=" ")
-print(cnt_5)
+print(cnt_3,cnt_5 )
